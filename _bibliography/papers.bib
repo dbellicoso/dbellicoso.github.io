@@ -34,6 +34,76 @@
   note={US Patent App. 18/938,800}
 }
 
+@article{jenelten2026autonomous,
+  preview={jenelten2026autonomous.jpg},
+  author    = {Jenelten, Fabian and Ishtaweera, Deepana and Garcia, Pablo and Margolese, Liana and Bogoslavskyi, Igor and Buonocore, Luca and Migliazza, Jan and Ecins, Aleksandrs and Wollschlaeger, Annika and Bellicoso, C. Dario and Nelson, Gabriel and Gawel, Abel and Hutter, Marco},
+  title     = {Autonomous Trail Racing with a Bicycle Robot},
+  journal   = {arXiv preprint arXiv:2611.15280},
+  year      = {2026},
+  abstract  = {Navigating off-road trails on a mountain bike requires diverse
+               locomotion skills, including aerial maneuvers, cornering, and
+               slip recovery, paired with sophisticated perception for scene
+               understanding. Translating these capabilities to autonomous,
+               two-wheeled robots remains a formidable challenge. We show that
+               autonomous, high-speed trail navigation can be achieved through
+               a single idea: encoding the trail as a semantic layer of the
+               terrain. In simulation, this layer embeds the navigation task
+               into the training environment; during deployment, it is
+               reconstructed onboard from camera and LiDAR data. First, we
+               introduce a unified learning framework that treats local
+               navigation and locomotion as a joint optimization problem,
+               bypassing the twist or pose command interface of classical
+               control hierarchies. With fixed reward weights, the same
+               framework produces both trail racing and agile parkour, shaped
+               only through terrain semantics and episode length. Second, our
+               perception pipeline combines a frozen vision foundation model
+               with a lightweight dual-head decoder that predicts per-pixel
+               terrain semantics and confidence scores, which are fused with
+               LiDAR range measurements into an egocentric semantic elevation
+               map at 30 Hz onboard an NVIDIA AGX Orin. We validate our
+               framework on the Ultra Mobility Vehicle (UMV), a bicycle robot
+               that autonomously raced across all sections of a kilometer-long,
+               unstructured mountain bike trail at speeds exceeding 5 m/s and
+               averaging 3.26 m/s. In simulation, our policy fails up to an
+               order of magnitude less often than hierarchical baselines while
+               driving faster.},
+  html = {https://arxiv.org/abs/2611.15280},
+  video = {https://youtu.be/dx8HOOTfwDE},
+  code = {https://github.com/rai-opensource/sem_map},
+  website = {https://pages.rai-inst.com/autonomous-trail-racing/},
+}
+
+@article{manni2026learning,
+  preview={manni2026learning.jpg},
+  author    = {Manni, Simone and Wollschl{\"a}ger, Annika and Bellicoso, C. Dario and Gawel, Abel and Hutter, Marco and Le Cleac'h, Simon and Br{\"u}digam, Jan},
+  title     = {Learning Multi-Phase Robot Loco-Manipulation via Phase-Conditioned Policy Optimization},
+  journal   = {arXiv preprint arXiv:2610.36270},
+  year      = {2026},
+  abstract  = {Complex whole-body loco-manipulation requires executing diverse
+               maneuvers, such as crouching, grasping, and locomotion, within a
+               single long-horizon task. While performing simple pick-and-place
+               behaviors is well-established, scaling to complex, long-horizon
+               tasks remains difficult. Currently, this challenge is addressed
+               by relying on human motion data and correspondingly humanoid
+               platforms, which limits platform independence and introduces
+               substantial data processing overhead. Instead, we extend
+               proximal policy optimization (PPO) to train a single policy for
+               multi-phase tasks across diverse robotic hardware, leveraging
+               prior task structure to shape behavior. Our method adapts PPO
+               using a phase-conditioned critic, phase-gated reward functions,
+               and a multi-phase reset curriculum to guide exploration. To
+               support varied hardware, we employ a decoupled hierarchical
+               control architecture that separates lower-level balancing
+               dynamics from high-level phase execution. We demonstrate
+               multi-stage loco-manipulation skills on hardware on both the Unitree
+               G1 and a Boston Dynamics Spot equipped with a manipulator arm,
+               and validate our design choices through ablations. Our approach
+               enables the acquisition of complex loco-manipulation behaviors
+               purely through environment interaction while directly
+               incorporating high-level task structure into policy learning.},
+  html = {https://arxiv.org/abs/2610.36270},
+}
+
 @article{bjelonic2020rollingdeep,
   preview={bjelonic2020rollingdeep.jpg},
   author={Bjelonic, Marko and Sankar, Prajish K. and Bellicoso, C. Dario and Vallery, Heike and Hutter, Marco},

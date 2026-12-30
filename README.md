@@ -8,7 +8,7 @@ If you want to preview your changes before pushing them live, you can build and 
 
 **Prerequisites:**
 
-- Ruby 3.2.2 (the same version the GitHub deploy action uses), installed in user space via `rbenv`
+- Ruby 3.2.x (the same series the GitHub deploy action uses), installed in user space via `rbenv`
 - [ImageMagick](https://imagemagick.org/), used to generate responsive WebP images (`imagemagick.enabled: true` in `_config.yml`)
 - Node.js (optional; only needed to run the Prettier formatter that CI checks)
 
